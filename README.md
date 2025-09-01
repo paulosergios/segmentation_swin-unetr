@@ -30,6 +30,20 @@ O projeto inclui:
 - Scripts de predição e reconstrução temporal;
 - Rotinas para cálculo de métricas quantitativas e análise estatística.
 
+## Modelos pré-treinados
+
+Os modelos resultantes do treinamento são grandes (~250 MB cada) e não estão versionados neste repositório.  
+Eles podem ser acessados através do seguinte link do Google Drive:
+
+🔗 [Download dos modelos pré-treinados](https://drive.google.com/drive/u/0/folders/1Ty7z3CR_az0nF-u0i5FjhBhyfUVRDxaH)
+
+### Nomes dos arquivos disponíveis:
+- `best_transformer3d_model_ve.pth` → Ventrículo Esquerdo (VE)  
+- `best_transformer3d_model_vd.pth` → Ventrículo Direito (VD)  
+- `best_transformer3d_model_mio.pth` → Miocárdio (MIO)  
+
+Para utilizar, baixe o arquivo desejado e indique o caminho via parâmetro `--model_path` nos scripts de predição.
+
 ## Considerações finais
 
 Este repositório foi desenvolvido com fins acadêmicos, de modo a servir como base para experimentação em segmentação cardíaca com Transformers. Sugere-se que pesquisadores utilizem checkpoints pré-treinados do MONAI/Hugging Face para realizar *fine-tuning* em seus próprios dados, a fim de explorar o ganho de desempenho em cenários práticos.
